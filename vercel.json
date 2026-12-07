@@ -3,6 +3,16 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "aula.wbandeira.com"
+        }
+      ],
+      "destination": "/tcm/index.html"
+    },
+    {
       "source": "/tcm",
       "destination": "/tcm/index.html"
     },
