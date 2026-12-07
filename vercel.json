@@ -2,14 +2,32 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/empresarios", "destination": "/diagnostico-empresarios" },
-    { "source": "/empres%C3%A1rios", "destination": "/diagnostico-empresarios" },
-    { "source": "/empresários", "destination": "/diagnostico-empresarios" }
+    {
+      "source": "/tcm",
+      "destination": "/tcm/index.html"
+    },
+    {
+      "source": "/empresarios",
+      "destination": "/diagnostico-empresarios"
+    },
+    {
+      "source": "/empres%C3%A1rios",
+      "destination": "/diagnostico-empresarios"
+    },
+    {
+      "source": "/empresários",
+      "destination": "/diagnostico-empresarios"
+    }
   ],
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "diag.pitchcompany.com.br" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "diag.pitchcompany.com.br"
+        }
+      ],
       "destination": "/empresarios",
       "permanent": false
     },
